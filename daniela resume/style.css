@@ -1,0 +1,12 @@
+.edit{
+    margin-left: 25px;
+    margin-top:  25px;
+    margin-right: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.line{
+    background-color: black;
+    height: 1px;
+    border: none;
+}
